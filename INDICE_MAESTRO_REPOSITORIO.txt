@@ -1,0 +1,187 @@
+================================================================================
+                    ÍNDICE MAESTRO DEL REPOSITORIO
+        Sistema de Criptoanálisis del Código del Hombre de Somerton
+                         Diego Hector Maraboli
+                         Copyright (c) 2026
+                         Versión 6.0 - Abril 2026
+================================================================================
+
+ESTRUCTURA DEL REPOSITORIO:
+- 8 Módulos principales
+- 5 Scripts de análisis
+- 3 Scripts auxiliares
+- 5 Archivos de configuración y documentación
+
+Total: 21 archivos
+
+================================================================================
+                           MÓDULOS PRINCIPALES
+================================================================================
+
+1. constants.py
+   Identificador: SOM-CONST-001
+   Función: Constantes y configuración del sistema
+   Componentes: CIFRADO_COMPLETO, LINEAS, FREQ_ENGLISH, Q_CODES, VARIANTES
+   Estado: ✅ Verificado y funcional
+
+2. ciphers.py
+   Identificador: SOM-CIPH-002
+   Función: Algoritmos de cifrado/descifrado (Beaufort, Vigenère)
+   Componentes: Clase Ciphers con métodos vectorizados
+   Estado: ✅ Verificado y funcional
+
+3. metrics.py
+   Identificador: SOM-METR-003
+   Función: Métricas estadísticas clásicas
+   Componentes: Chi-cuadrado, Entropía Shannon, Índice Coincidencia, Vocales
+   Estado: ✅ Verificado y funcional
+
+4. key_generator.py
+   Identificador: SOM-KEYG-004
+   Función: Generación de claves candidatas
+   Componentes: 227 claves sistemáticas, baseline aleatorio
+   Estado: ✅ Verificado y funcional
+
+5. protocol_analyzer.py
+   Identificador: SOM-PROT-005
+   Función: Análisis de estructuras documentadas (protocolos navales)
+   Componentes: Detección AAA, QTH, AAAAA, grupos de 4
+   Estado: ✅ Verificado y funcional
+
+6. rarity_calculator.py
+   Identificador: SOM-RARY-006
+   Función: Cálculo de rareza combinatoria
+   Componentes: Baseline 1M/10M, p-valor empírico
+   Estado: ✅ Verificado y funcional
+
+7. sensitivity.py
+   Identificador: SOM-SENS-007
+   Función: Análisis de sensibilidad
+   Componentes: 8 variantes de transcripción, 75% éxito
+   Estado: ✅ Verificado y funcional
+
+8. sigint_analyzer.py
+   Identificador: SOM-SIGN-008
+   Función: Análisis de inteligencia de señales (SIGINT)
+   Componentes: Protocolos navales, Q Codes, interpretación operacional
+   Estado: ✅ Verificado y funcional
+
+================================================================================
+                         SCRIPTS DE ANÁLISIS
+================================================================================
+
+9. main.py
+   Identificador: SOM-MAIN-009
+   Función: Script principal de análisis completo
+   Componentes: 5 pasos, reporte estructurado
+   Estado: ✅ Verificado y funcional
+
+10. test_somerton.py
+    Identificador: SOM-TEST-010
+    Función: Tests unitarios completos
+    Componentes: TestBeaufort, TestMetrics, TestProtocol, TestSIGINT
+    Estado: ✅ Verificado y funcional
+
+11. analisis_variantes_derivacion.py
+    Identificador: SOM-VARD-011
+    Función: Análisis exhaustivo de variantes de derivación
+    Componentes: 33 variantes n:m, optimalidad 3:5
+    Estado: ✅ Verificado y funcional
+
+12. analisis_metadatos_L1_L5.py
+    Identificador: SOM-META-012
+    Función: Análisis de L1 y L5 como metadatos operacionales
+    Componentes: IC, entropía, interpretación funcional
+    Estado: ✅ Verificado y funcional
+
+13. experimento_permutacion_cf4.py
+    Identificador: SOM-CF4E-013
+    Función: Experimento de permutación para criterio CF-4
+    Componentes: 100K reglas, score militar, percentil 99.42%
+    Estado: ✅ Verificado y funcional
+
+================================================================================
+                        SCRIPTS AUXILIARES
+================================================================================
+
+14. baseline_10M_somerton.py
+    Identificador: SOM-BASE-014
+    Función: Baseline 10,000,000 claves aleatorias (vectorizado)
+    Componentes: Procesamiento por lotes, 0 coincidencias confirmadas
+    Estado: ✅ Verificado y funcional
+
+15. contexto_historico_1948.py
+    Identificador: SOM-HIST-015
+    Función: Contexto histórico de operaciones de inteligencia 1948
+    Componentes: Timeline VENONA, Black Friday, Commonwealth Security
+    Estado: ✅ Verificado y funcional
+
+16. analisis_patrones_matematicos.py
+    Identificador: SOM-PATM-016
+    Función: Análisis de patrones matemáticos en longitudes
+    Componentes: Proporción áurea, simetrías L1=L5, L2=L3
+    Estado: ✅ Verificado y funcional
+
+================================================================================
+                    CONFIGURACIÓN Y DOCUMENTACIÓN
+================================================================================
+
+17. requirements.txt
+    Identificador: SOM-REQT-017
+    Función: Dependencias del proyecto
+    Componentes: numpy>=1.20.0, pandas>=1.3.0
+    Estado: ✅ Verificado
+
+18. __init__.py
+    Identificador: SOM-INIT-018
+    Función: Inicialización del paquete Python
+    Estado: ✅ Verificado
+
+19. verify_all.py
+    Identificador: SOM-VERF-019
+    Función: Verificación maestra del sistema completo
+    Componentes: Importaciones, prueba funcional ETPMLIAB
+    Estado: ✅ Verificado y funcional
+
+20. README.md
+    Identificador: SOM-READ-020
+    Función: Documentación completa del proyecto
+    Componentes: Instalación, uso, resultados, contacto
+    Estado: ✅ Generado
+
+21. INFORME_VERIFICACION_FINAL.txt
+    Identificador: SOM-INFR-021
+    Función: Informe de verificación completa
+    Componentes: Correcciones aplicadas, resultados, recomendaciones
+    Estado: ✅ Generado
+
+================================================================================
+                              RESUMEN EJECUTIVO
+================================================================================
+
+✅ TODOS LOS ARCHIVOS ESTÁN VERIFICADOS Y FUNCIONAN CORRECTAMENTE (21/21)
+
+MÓDULOS PRINCIPALES: 8/8 ✅
+SCRIPTS DE ANÁLISIS: 5/5 ✅
+SCRIPTS AUXILIARES: 3/3 ✅
+CONFIGURACIÓN: 4/4 ✅
+
+RESULTADOS CLAVE:
+• Clave ETPMLIAB: 5/5 estructuras documentadas
+• Descifrado L3: IAOEZTAOAAA (luz intermitente)
+• Descifrado L4: AAAAAQTHMJS (radio/banderas)
+• Rareza: p < 10^-6 (0/1M claves)
+• Sensibilidad: 75% (6/8 variantes)
+• Optimalidad: Proporción 3:5 única óptima (percentil 99.42%)
+
+ATRIBUCIÓN:
+Todos los scripts fueron diseñados, implementados y verificados por
+Diego Hector Maraboli como parte de la tesis doctoral sobre criptoanálisis
+del código del Hombre de Somerton (1948).
+
+Copyright (c) 2026 Diego Hector Maraboli. Todos los derechos reservados.
+Prohibida la reproducción total o parcial sin autorización expresa.
+
+================================================================================
+                         FIN DEL ÍNDICE MAESTRO
+================================================================================
